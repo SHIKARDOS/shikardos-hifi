@@ -7,6 +7,20 @@
 - Купить лицензию: https://shikardos.net/hifi-buy.html
 - Последний релиз: https://github.com/SHIKARDOS/shikardos-hifi/releases/latest
 
+## Как выглядит плеер
+
+Один трек — три настроения плеера. На этих экранах — Hi‑Fi Shikardos 1.0.2, трек «Код без ошибок» (Shikardos · Melody) и обложка «Орех и алюминий». Тема «Умная» берёт оттенок интерфейса с обложки.
+
+| День | Ночь | Умная |
+|---|---|---|
+| <img src="screenshots/hifi-main-day.webp" width="250" alt="Hi-Fi Shikardos, тема День, трек Код без ошибок"> | <img src="screenshots/hifi-main-night.webp" width="250" alt="Hi-Fi Shikardos, тема Ночь"> | <img src="screenshots/hifi-main-smart.webp" width="250" alt="Hi-Fi Shikardos, тема Умная"> |
+
+| Медиатека · альбом Melody | Медиатека · Ночь | Тракт |
+|---|---|---|
+| <img src="screenshots/hifi-album-day.webp" width="250" alt="Медиатека Hi-Fi Shikardos: альбом Melody, трек Код без ошибок"> | <img src="screenshots/hifi-album-night.webp" width="250" alt="Альбом Melody в ночной теме Hi-Fi Shikardos"> | <img src="screenshots/hifi-tract-day.webp" width="250" alt="Тракт Hi-Fi Shikardos: FLAC 96 кГц 24 бита"> |
+
+Больше экранов — в [полном мануале](https://shikardos.net/hifi-manual.html).
+
 ## Скачать
 
 Готовый APK прикреплён к разделу **Releases**. Контрольная сумма SHA-256
