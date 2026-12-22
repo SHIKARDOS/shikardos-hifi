@@ -6,7 +6,6 @@
 - Полный мануал: https://shikardos.net/hifi-manual.html
 - Купить лицензию: https://shikardos.net/hifi-buy.html
 - Последний релиз: https://github.com/SHIKARDOS/shikardos-hifi/releases/latest
-- Зеркало (прямая ссылка на APK): https://cloud.mail.ru/public/9nD1/aNpKotcU8/SHIKARDOS-HiFi-1.0.3-vc452.apk
 - Папка в Облаке Mail.ru: https://cloud.mail.ru/public/9nD1/aNpKotcU8
 
 ## Как выглядит плеер
@@ -28,13 +27,13 @@
 Готовый APK прикреплён к разделу **Releases**. Контрольная сумма SHA-256
 лежит рядом с файлом и в `SHA256SUMS`.
 
-Версия 1.0.3 (versionCode 452), Android 8.0+.
+Версия 1.0.4 (versionCode 456), Android 8.0+.
 
-В 1.0.3 добавлена «Диагностика» (Настройки → «Диагностика и обратная
-связь») с журналом, который переживает перезапуск и отправляется
-.txt-файлом; устранены задержки интерфейса при повторном запуске с очень
-длинной очередью; ускорено восстановление очереди; исправлен запуск
-DSF, DFF и WV, выбранных из медиатеки.
+В 1.0.4 расширена поддержка форматов: AIFF/AIFC, WMA, APE, TTA, Musepack, TAK,
+MKA, AC3/E-AC3, DTS, TrueHD/MLP, SACD ISO, W64, CAF, VOC, Shorten, OMA,
+MP1/MP2, AMR, M4B и другие. WavPack с плавающей точкой, hybrid и mono больше
+не отклоняются; для профилей WavPack и DSD, не прошедших быстрый путь,
+работает FFmpeg. Исправлена длительность AMR.
 
 ## Установка
 
@@ -57,8 +56,8 @@ DSF, DFF и WV, выбранных из медиатеки.
 
 ## Проверка файла
 
-Для версии 1.0.3 (vc452):
+Для версии 1.0.4 (vc456):
 
 ```
-5b886c8c3f109fa5ab86e1ac1b06d694e36532175af3ee34f5f52261d7f91a26  SHIKARDOS-HiFi-1.0.3-vc452.apk
+3d4a905c13c1ad499a7e570bc871bbc673ac0d44f4353f7e5779009f0775781b  SHIKARDOS-HiFi-1.0.4-vc456.apk
 ```
