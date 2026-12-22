@@ -3,6 +3,7 @@
 Официальные релизы Android-плеера **Hi-Fi Shikardos**.
 
 - Сайт: https://shikardos.net
+- Полный мануал: https://shikardos.net/hifi-manual.html
 - Купить лицензию: https://shikardos.net/hifi-buy.html
 - Последний релиз: https://github.com/SHIKARDOS/shikardos-hifi/releases/latest
 
@@ -11,7 +12,11 @@
 Готовый APK прикреплён к разделу **Releases**. Контрольная сумма SHA-256
 лежит рядом с файлом и в `SHA256SUMS`.
 
-Версия 1.0.1 (versionCode 448), Android 8.0+.
+Версия 1.0.2 (versionCode 449), Android 8.0+.
+
+В 1.0.2 в экран «Настройки → Инструкция» добавлена кнопка перехода
+на полный мануал с экранами, а название плеера приведено к единому
+написанию Hi-Fi Shikardos во всех системных подписях.
 
 ## Установка
 
@@ -34,8 +39,8 @@
 
 ## Проверка файла
 
-Для версии 1.0.1 (vc448):
+Для версии 1.0.2 (vc449):
 
 ```
-021ca97cb6d2359596c1734038593d91469cbfa07383125fd23f5f778edd394a  SHIKARDOS-HiFi-1.0.1-vc448.apk
+340c60200383f36310010a18ce245ede930852f4f2786570b58996cb9312e730  SHIKARDOS-HiFi-1.0.2-vc449.apk
 ```
