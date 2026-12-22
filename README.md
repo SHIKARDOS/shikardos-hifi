@@ -1,6 +1,6 @@
-# SHIKARDOS Hi-Fi
+# Hi‑Fi SHIKARDOS
 
-Официальные релизы Android-плеера **SHIKARDOS Hi-Fi**.
+Официальные релизы Android-плеера **Hi‑Fi SHIKARDOS**.
 
 - Сайт: https://shikardos.net
 - Купить лицензию: https://shikardos.net/hifi-buy.html
