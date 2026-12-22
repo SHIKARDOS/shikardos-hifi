@@ -6,6 +6,7 @@
 - Полный мануал: https://shikardos.net/hifi-manual.html
 - Купить лицензию: https://shikardos.net/hifi-buy.html
 - Последний релиз: https://github.com/SHIKARDOS/shikardos-hifi/releases/latest
+- Зеркало (прямая ссылка на APK): https://cloud.mail.ru/public/ZCkM/9yBnBhwh9
 - Папка в Облаке Mail.ru: https://cloud.mail.ru/public/9nD1/aNpKotcU8
 
 ## Как выглядит плеер
