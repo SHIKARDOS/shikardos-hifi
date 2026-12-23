@@ -23,6 +23,8 @@
 
 Больше экранов — в [полном мануале](https://shikardos.net/hifi-manual.html).
 
+Пошаговые фотоуроки Honor с рамками и пояснениями: [PEq, TONE, STAGE, REVERB, PREAMP, L/R, AutoEq, темы, таймер, настройки и лицензия](MANUAL-HONOR-PHOTO-1.0.4.md). Все 10 новых глав также на сайте: https://shikardos.net/hifi-manual.html#s20
+
 ## Скачать
 
 Готовый APK прикреплён к разделу **Releases**. Контрольная сумма SHA-256
