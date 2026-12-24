@@ -6,7 +6,7 @@
 - Полный мануал: https://shikardos.net/hifi-manual.html
 - Купить лицензию (800 ₽ или 500 ★ Telegram Stars): https://shikardos.net/hifi-buy.html#license
 - Последний релиз: https://github.com/SHIKARDOS/shikardos-hifi/releases/latest
-- Зеркало (прямая ссылка на APK): https://cloud.mail.ru/public/jDrA/AHNiBmoKm
+- Зеркало (прямая ссылка на APK): https://cloud.mail.ru/public/TNVi/pJDMefwQk
 - Папка в Облаке Mail.ru: https://cloud.mail.ru/public/9nD1/aNpKotcU8
 
 ## Как выглядит плеер
